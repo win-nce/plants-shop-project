@@ -5,14 +5,14 @@ import { RiShoppingBag4Line } from "react-icons/ri";
 import { HiOutlineMenuAlt4 } from "react-icons/hi";
 
 export const Header = () => {
-    return <header className="text-[#FFFFFF]">
-        <div className="grid grid-cols-3 gap-4 pt-[40px]">
+    return <header className="text-white/80">
+        <div className="grid grid-cols-3 gap-4 pt-[57px]">
             <div className="flex items-center ml-2">
                 <img src={ PlantLogo } className="w-[45px] h-[45px]"/>
-                <div className="text-3xl font-semibold ml-3">Planto.</div>
+                <div className="text-3xl font-bold ml-3">Planto.</div>
             </div>
         
-            <nav className="space-x-[80px] text-lg justify-between ml-auto">
+            <nav className="space-x-[80px] text-xl justify-between ml-auto">
                     {
                         nav.map(navItem => <a key={navItem.id} href={navItem.to}>{navItem.name}</a>)
                     }
