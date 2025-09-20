@@ -6,18 +6,18 @@ import { HiOutlineMenuAlt4 } from "react-icons/hi";
 
 export const Header = () => {
     return <header className="text-white/80">
-        <div className="grid grid-cols-3 gap-4 pt-[57px]">
-            <div className="flex items-center ml-2">
-                <img src={ PlantLogo } className="w-[45px] h-[45px]"/>
-                <div className="text-3xl font-bold ml-3">Planto.</div>
+        <div className="grid grid-cols-3 pt-[57px]">
+            <div className="flex items-center">
+                <img src={ PlantLogo } className="w-[50px] h-[50px]"/>
+                <div className="text-4xl font-bold ml-3 font-i">Planto.</div>
             </div>
         
-            <nav className="space-x-[80px] text-xl justify-between ml-auto">
+            <nav className="space-x-[70px] text-2xl">
                     {
                         nav.map(navItem => <a key={navItem.id} href={navItem.to}>{navItem.name}</a>)
                     }
             </nav>
-            <div className="flex items-center gap-[40px] text-2xl justify-between ml-auto">
+            <div className="flex items-center gap-[40px] text-3xl ml-auto">
                 <IoSearchOutline />
                 <RiShoppingBag4Line />
                 <HiOutlineMenuAlt4 />
